@@ -20,6 +20,19 @@
     ],
     "work": [
         {
+            "name": "GeCo",
+            "position": "Product & Digitalization Engineer",
+            "startDate": "2026-09-28",
+            "endDate": "2026-12-28",
+            "summary": "Technology consulting project focused on applied AI, knowledge management and the company's internal platforms.",
+            "highlights": [
+                "Designed and built a \"second brain\" to centralize internal knowledge, including a file distillation component powered by LLMs managed through Amazon Bedrock.",
+                "Built an expense-reporting module from scratch within the company's internal platform to replace Rindegastos, reducing reliance on third-party APIs and MCPs.",
+                "Designed and implemented a data governance framework built to be reusable beyond a single consulting engagement.",
+                "Built new features, provided support and strengthened security across internal platforms used with external clients, including the Semso websites."
+            ]
+        },
+        {
             "name": "Seicho Software Factory",
             "position": "Software Engineer",
             "startDate": "2026-03-01",
@@ -164,7 +177,7 @@
         "frontend": ["Next.js", "React", "Vue.js", "Nuxt"],
         "backend": ["NestJS", "Node.js", "FastAPI"],
         "databases": ["PostgreSQL", "MongoDB"],
-        "devops": ["Docker", "GitHub Actions", "Fly.io"],
+        "devops": ["Docker", "GitHub Actions", "Fly.io", "AWS (Amazon Bedrock)"],
         "tools": ["Git", "GitHub", "Claude", "Cursor"]
     },
     "cv": {
