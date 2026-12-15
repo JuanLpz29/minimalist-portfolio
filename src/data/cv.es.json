@@ -105,7 +105,8 @@
                 "poster": "/videos/poster-bandicash.jpg",
                 "label": "Video demo de Bandicash"
             },
-            "badge": "Repositorio privado · recorrido del código a pedido"
+            "architecture": "/architecture-bandicash-es.svg",
+            "badge": "Repositorio privado"
         },
         {
             "name": "jlopezdigital",

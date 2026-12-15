@@ -24,7 +24,7 @@ const STATUS_CLASS: Record<string, string> = {
 	<ul>
 		{
 			items.map(
-				({ name, status, description, url, github, private: isPrivate, badge, roadmap, featured, video, stack }: any) => (
+				({ name, status, description, url, github, private: isPrivate, badge, roadmap, featured, video, stack, architecture }: any) => (
 					<li class:list={{ featured }}>
 						<article>
 							{video && (
@@ -58,6 +58,11 @@ const STATUS_CLASS: Record<string, string> = {
 								{url && (
 									<a href={url} target="_blank" rel="noopener noreferrer">
 										{t.projects.liveDemo}
+									</a>
+								)}
+								{architecture && (
+									<a href={architecture} target="_blank" rel="noopener noreferrer">
+										{t.projects.architecture}
 									</a>
 								)}
 								{github && (

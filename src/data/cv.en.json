@@ -105,7 +105,8 @@
                 "poster": "/videos/poster-bandicash.jpg",
                 "label": "Bandicash demo video (Spanish captions)"
             },
-            "badge": "Private repository · code walkthrough on request"
+            "architecture": "/architecture-bandicash-en.svg",
+            "badge": "Private repository"
         },
         {
             "name": "jlopezdigital",
