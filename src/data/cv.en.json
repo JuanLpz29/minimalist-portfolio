@@ -100,10 +100,10 @@
                 "Vercel"
             ],
             "video": {
-                "webm": "/videos/bandicash-demo-v3.webm",
-                "mp4": "/videos/bandicash-demo-v3.mp4",
-                "poster": "/videos/poster-bandicash.jpg",
-                "label": "Bandicash demo video (Spanish captions)"
+                "webm": "/videos/bandicash-demo-en.webm",
+                "mp4": "/videos/bandicash-demo-en.mp4",
+                "poster": "/videos/poster-bandicash-en.jpg",
+                "label": "Bandicash demo video"
             },
             "architecture": "/architecture-bandicash-en.svg",
             "badge": "Private repository"
