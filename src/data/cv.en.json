@@ -87,6 +87,28 @@
     ],
     "projects": [
         {
+            "name": "Bandicash",
+            "status": "LIVE",
+            "featured": true,
+            "description": "A personal finance PWA I designed and built on my own to replace a spreadsheet I rebuilt every month. It tracks credit cards, installments, shared expenses and what's left of the monthly budget, and I use it every day. It is also an MCP server, so an AI assistant can log expenses or answer \"what's left to pay?\" through tool calls.",
+            "stack": [
+                "Nuxt 4 full-stack (Nitro API)",
+                "TypeScript",
+                "Drizzle + PostgreSQL (Neon)",
+                "Vitest with in-memory PGlite",
+                "GitHub Actions",
+                "Vercel"
+            ],
+            "video": {
+                "webm": "/videos/bandicash-demo-en.webm",
+                "mp4": "/videos/bandicash-demo-en.mp4",
+                "poster": "/videos/poster-bandicash-en.jpg",
+                "label": "Bandicash demo video"
+            },
+            "architecture": "/architecture-bandicash-en.svg",
+            "badge": "Private repository"
+        },
+        {
             "name": "jlopezdigital",
             "status": "LIVE",
             "description": "Commercial landing for jlopezdigital.cl: static sites and web presence for local businesses (Astro). Private repo.",
@@ -125,12 +147,6 @@
             "status": "IN DEVELOPMENT",
             "description": "A small FastAPI + Nuxt tool to log the books I read and track how long each one takes.",
             "github": "https://github.com/JuanLpz29/books-register"
-        },
-        {
-            "name": "Bandicash",
-            "status": "LIVE",
-            "description": "Personal finance PWA with an MCP server, so Claude can log expenses, statements and receipts as tool calls. Nuxt 4 full-stack (Nitro API, Drizzle, PostgreSQL), web push reminders, Vitest suite running against in-memory Postgres (PGlite), CI on GitHub Actions, deployed on Vercel + Neon.",
-            "private": true
         },
         {
             "name": "TuVigía",

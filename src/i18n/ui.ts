@@ -28,6 +28,7 @@ export const ui = {
             privateBadge: "Private repository",
             liveDemo: "View site",
             code: "Code",
+            architecture: "Architecture",
             roadmapStatus: {
                 done: "Done",
                 "in-progress": "In progress",
@@ -92,6 +93,7 @@ export const ui = {
             privateBadge: "Repositorio privado",
             liveDemo: "Ver sitio",
             code: "Código",
+            architecture: "Arquitectura",
             roadmapStatus: {
                 done: "Hecho",
                 "in-progress": "En progreso",

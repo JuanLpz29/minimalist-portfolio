@@ -87,6 +87,28 @@
     ],
     "projects": [
         {
+            "name": "Bandicash",
+            "status": "LIVE",
+            "featured": true,
+            "description": "Una PWA de finanzas personales que diseñé y construí solo, para reemplazar la planilla que rehacía cada mes. Registra tarjetas de crédito, cuotas, gastos compartidos y lo que queda libre del presupuesto del mes, y la uso todos los días. Además es un servidor MCP: un asistente de IA puede registrar gastos o responder \"¿qué me falta pagar?\" mediante tool calls.",
+            "stack": [
+                "Nuxt 4 full-stack (API en Nitro)",
+                "TypeScript",
+                "Drizzle + PostgreSQL (Neon)",
+                "Vitest con PGlite en memoria",
+                "GitHub Actions",
+                "Vercel"
+            ],
+            "video": {
+                "webm": "/videos/bandicash-demo-v3.webm",
+                "mp4": "/videos/bandicash-demo-v3.mp4",
+                "poster": "/videos/poster-bandicash.jpg",
+                "label": "Video demo de Bandicash"
+            },
+            "architecture": "/architecture-bandicash-es.svg",
+            "badge": "Repositorio privado"
+        },
+        {
             "name": "jlopezdigital",
             "status": "LIVE",
             "description": "Landing comercial de jlopezdigital.cl: sitios estáticos y presencia web para negocios locales (Astro). Repo privado.",
@@ -125,12 +147,6 @@
             "status": "IN DEVELOPMENT",
             "description": "Una pequeña herramienta con FastAPI + Nuxt para registrar los libros que leo y cuánto tiempo me toma cada uno.",
             "github": "https://github.com/JuanLpz29/books-register"
-        },
-        {
-            "name": "Bandicash",
-            "status": "LIVE",
-            "description": "PWA de finanzas personales con servidor MCP, para que Claude registre gastos, cartolas y boletas como llamadas a herramientas. Full-stack con Nuxt 4 (API en Nitro, Drizzle, PostgreSQL), recordatorios con web push, tests con Vitest sobre Postgres en memoria (PGlite), CI en GitHub Actions y despliegue en Vercel + Neon.",
-            "private": true
         },
         {
             "name": "TuVigía",
