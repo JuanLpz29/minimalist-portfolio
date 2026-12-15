@@ -24,14 +24,25 @@ const STATUS_CLASS: Record<string, string> = {
 	<ul>
 		{
 			items.map(
-				({ name, status, description, url, github, private: isPrivate, badge, roadmap }: any) => (
-					<li>
+				({ name, status, description, url, github, private: isPrivate, badge, roadmap, featured, video, stack }: any) => (
+					<li class:list={{ featured }}>
 						<article>
+							{video && (
+								<video controls preload="none" playsinline poster={video.poster} aria-label={video.label}>
+									<source src={video.webm} type="video/webm" />
+									<source src={video.mp4} type="video/mp4" />
+								</video>
+							)}
 							<header>
 								<h3>{name}</h3>
 								<span class={`status ${STATUS_CLASS[status] ?? ""}`}>{status}</span>
 							</header>
 							<p>{description}</p>
+							{stack && (
+								<ul class="stack">
+									{stack.map((tech: string) => <li>{tech}</li>)}
+								</ul>
+							)}
 							{roadmap && (
 								<ol class="roadmap">
 									{roadmap.map(({ label, status: stepStatus }: any) => (
@@ -71,6 +82,34 @@ const STATUS_CLASS: Record<string, string> = {
 		grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
 		gap: 1rem;
 		margin-inline: -16px;
+	}
+
+	li.featured {
+		grid-column: 1 / -1;
+	}
+
+	video {
+		display: block;
+		width: 100%;
+		aspect-ratio: 16 / 9;
+		border-radius: 6px;
+		background: #0b0f17;
+	}
+
+	.stack {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 4px;
+		margin: 0;
+	}
+
+	.stack li {
+		border-radius: 6px;
+		background: #eee;
+		color: #444;
+		font-size: 0.6rem;
+		font-weight: 500;
+		padding: 0.2rem 0.6rem;
 	}
 
 	article {
@@ -219,8 +258,27 @@ const STATUS_CLASS: Record<string, string> = {
 		color: #999;
 	}
 
+	@media (width > 900px) {
+		li.featured article {
+			display: grid;
+			grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+			align-content: start;
+			column-gap: 20px;
+		}
+
+		li.featured video {
+			grid-row: 1 / span 5;
+		}
+	}
+
+	@media print {
+		video {
+			display: none;
+		}
+	}
+
 	@media (width <= 700px) {
-		ul {
+		ul:not(.stack) {
 			margin-inline: 0px;
 			grid-template-columns: 1fr;
 		}
